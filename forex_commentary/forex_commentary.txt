@@ -1,0 +1,2522 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html id="ctl00_htmlTag" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:og="http://ogp.me/ns#">
+ <head id="ctl00_Head1">
+  <script async="" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js">
+  </script>
+  <script>
+   window.googletag = window.googletag || {cmd: []}; googletag.cmd.push(function() {
+googletag.defineSlot('/21809114589/ArticleList_RTT_1x1_BTF_1', [1, 1], 'div-gpt-ad-1582552352966-0').addService(googletag.pubads());
+googletag.defineSlot('/21809114589/marketarticlelist_rtt_300x250_atf_1', [300, 250], 'div-gpt-ad-1568201650341-0').addService(googletag.pubads());
+googletag.defineSlot('/21809114589/marketarticlelist_rtt_300x250_btf_2', [300, 250], 'div-gpt-ad-1568201678547-0').addService(googletag.pubads());
+googletag.defineSlot('/21809114589/marketarticlelist_rtt_300x250_btf_3', [300, 250], 'div-gpt-ad-1568201704736-0').addService(googletag.pubads());
+var mappingadleaderboard = googletag.sizeMapping().
+            addSize([992, 0], [[970, 90], [728, 90], [300, 250], [1, 1]]). //desktop
+            addSize([768, 0], [[300, 250], [728, 90], [1, 1]]). //tablet
+            addSize([320, 0], [[320, 50], [320, 100], [300, 250], [1, 1]]). //mobile
+            addSize([0, 0], [[320, 50], [1, 1]]). //other
+            build();
+            googletag.defineSlot('/21809114589/marketarticlelist_rtt_728x90_atf', [728, 90], 'div-gpt-ad-1568201729686-0').defineSizeMapping(mappingadleaderboard).addService(googletag.pubads());
+var mappingmatchedcontent = googletag.sizeMapping().
+	addSize([0, 0], [[300, 600], [1, 1]]). //all-device
+	build();
+	googletag.defineSlot('/21809114589/marketarticlelist_rtt_responsive_btf', ['fluid'], 'div-gpt-ad-1568201759401-0').defineSizeMapping(mappingmatchedcontent).addService(googletag.pubads());
+
+googletag.enableServices(); });
+  </script>
+  <title>
+   Currency News, Forex Commentary – RTTNews
+  </title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Currency News, Forex Commentary – RTTNews" property="og:title"/>
+  <meta content="article" property="og:type"/>
+  <meta content="https://www.rttnews.com/list/forex-commentary.aspx" property="og:url"/>
+  <meta content="https://cdn.rttnews.com/images/v4/RTTNews-logo-512x512.png" property="og:image"/>
+  <meta content="512" property="og:image:width"/>
+  <meta content="512" property="og:image:height"/>
+  <meta content="RTTNews" property="og:site_name"/>
+  <meta content="1534781310" property="fb:admins"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="@RTTNews" name="twitter:site"/>
+  <meta content="noodp" name="robots"/>
+  <script>
+   (function(){/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+'use strict';var g=function(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}},l=this||self,m=/^[\w+/_-]+[=]{0,2}$/,p=null,q=function(){},r=function(a){var b=typeof a;if("object"==b)if(a){if(a instanceof Array)return"array";if(a instanceof Object)return b;var c=Object.prototype.toString.call(a);if("[object Window]"==c)return"object";if("[object Array]"==c||"number"==typeof a.length&&"undefined"!=typeof a.splice&&"undefined"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable("splice"))return"array";
+if("[object Function]"==c||"undefined"!=typeof a.call&&"undefined"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable("call"))return"function"}else return"null";else if("function"==b&&"undefined"==typeof a.call)return"object";return b},u=function(a,b){function c(){}c.prototype=b.prototype;a.prototype=new c;a.prototype.constructor=a};var v=function(a,b){Object.defineProperty(l,a,{configurable:!1,get:function(){return b},set:q})};var y=function(a,b){this.b=a===w&&b||"";this.a=x},x={},w={};var aa=function(a,b){a.src=b instanceof y&&b.constructor===y&&b.a===x?b.b:"type_error:TrustedResourceUrl";if(null===p)b:{b=l.document;if((b=b.querySelector&&b.querySelector("script[nonce]"))&&(b=b.nonce||b.getAttribute("nonce"))&&m.test(b)){p=b;break b}p=""}b=p;b&&a.setAttribute("nonce",b)};var z=function(){return Math.floor(2147483648*Math.random()).toString(36)+Math.abs(Math.floor(2147483648*Math.random())^+new Date).toString(36)};var A=function(a,b){b=String(b);"application/xhtml+xml"===a.contentType&&(b=b.toLowerCase());return a.createElement(b)},B=function(a){this.a=a||l.document||document};B.prototype.appendChild=function(a,b){a.appendChild(b)};var C=function(a,b,c,d,e,f){try{var k=a.a,h=A(a.a,"SCRIPT");h.async=!0;aa(h,b);k.head.appendChild(h);h.addEventListener("load",function(){e();d&&k.head.removeChild(h)});h.addEventListener("error",function(){0<c?C(a,b,c-1,d,e,f):(d&&k.head.removeChild(h),f())})}catch(n){f()}};var ba=l.atob("aHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vaW1hZ2VzL2ljb25zL21hdGVyaWFsL3N5c3RlbS8xeC93YXJuaW5nX2FtYmVyXzI0ZHAucG5n"),ca=l.atob("WW91IGFyZSBzZWVpbmcgdGhpcyBtZXNzYWdlIGJlY2F1c2UgYWQgb3Igc2NyaXB0IGJsb2NraW5nIHNvZnR3YXJlIGlzIGludGVyZmVyaW5nIHdpdGggdGhpcyBwYWdlLg=="),da=l.atob("RGlzYWJsZSBhbnkgYWQgb3Igc2NyaXB0IGJsb2NraW5nIHNvZnR3YXJlLCB0aGVuIHJlbG9hZCB0aGlzIHBhZ2Uu"),ea=function(a,b,c){this.b=a;this.f=new B(this.b);this.a=null;this.c=[];this.g=!1;this.i=b;this.h=c},F=function(a){if(a.b.body&&!a.g){var b=
+function(){D(a);l.setTimeout(function(){return E(a,3)},50)};C(a.f,a.i,2,!0,function(){l[a.h]||b()},b);a.g=!0}},D=function(a){for(var b=G(1,5),c=0;c<b;c++){var d=H(a);a.b.body.appendChild(d);a.c.push(d)}b=H(a);b.style.bottom="0";b.style.left="0";b.style.position="fixed";b.style.width=G(100,110).toString()+"%";b.style.zIndex=G(2147483544,2147483644).toString();b.style["background-color"]=I(249,259,242,252,219,229);b.style["box-shadow"]="0 0 12px #888";b.style.color=I(0,10,0,10,0,10);b.style.display=
+"flex";b.style["justify-content"]="center";b.style["font-family"]="Roboto, Arial";c=H(a);c.style.width=G(80,85).toString()+"%";c.style.maxWidth=G(750,775).toString()+"px";c.style.margin="24px";c.style.display="flex";c.style["align-items"]="flex-start";c.style["justify-content"]="center";d=A(a.f.a,"IMG");d.className=z();d.src=ba;d.style.height="24px";d.style.width="24px";d.style["padding-right"]="16px";var e=H(a),f=H(a);f.style["font-weight"]="bold";f.textContent=ca;var k=H(a);k.textContent=da;J(a,
+e,f);J(a,e,k);J(a,c,d);J(a,c,e);J(a,b,c);a.a=b;a.b.body.appendChild(a.a);b=G(1,5);for(c=0;c<b;c++)d=H(a),a.b.body.appendChild(d),a.c.push(d)},J=function(a,b,c){for(var d=G(1,5),e=0;e<d;e++){var f=H(a);b.appendChild(f)}b.appendChild(c);c=G(1,5);for(d=0;d<c;d++)e=H(a),b.appendChild(e)},G=function(a,b){return Math.floor(a+Math.random()*(b-a))},I=function(a,b,c,d,e,f){return"rgb("+G(Math.max(a,0),Math.min(b,255)).toString()+","+G(Math.max(c,0),Math.min(d,255)).toString()+","+G(Math.max(e,0),Math.min(f,
+255)).toString()+")"},H=function(a){a=A(a.f.a,"DIV");a.className=z();return a},E=function(a,b){0>=b||null!=a.a&&0!=a.a.offsetHeight&&0!=a.a.offsetWidth||(fa(a),D(a),l.setTimeout(function(){return E(a,b-1)},50))},fa=function(a){var b=a.c;var c="undefined"!=typeof Symbol&&Symbol.iterator&&b[Symbol.iterator];b=c?c.call(b):{next:g(b)};for(c=b.next();!c.done;c=b.next())(c=c.value)&&c.parentNode&&c.parentNode.removeChild(c);a.c=[];(b=a.a)&&b.parentNode&&b.parentNode.removeChild(b);a.a=null};var ia=function(a,b,c,d,e){var f=ha(c),k=function(n){n.appendChild(f);l.setTimeout(function(){f?(0!==f.offsetHeight&&0!==f.offsetWidth?b():a(),f.parentNode&&f.parentNode.removeChild(f)):a()},d)},h=function(n){document.body?k(document.body):0<n?l.setTimeout(function(){h(n-1)},e):b()};h(3)},ha=function(a){var b=document.createElement("div");b.className=a;b.style.width="1px";b.style.height="1px";b.style.position="absolute";b.style.left="-10000px";b.style.top="-10000px";b.style.zIndex="-10000";return b};var K={},L=null;var M=function(){},N="function"==typeof Uint8Array,O=function(a,b){a.b=null;b||(b=[]);a.j=void 0;a.f=-1;a.a=b;a:{if(b=a.a.length){--b;var c=a.a[b];if(!(null===c||"object"!=typeof c||Array.isArray(c)||N&&c instanceof Uint8Array)){a.g=b-a.f;a.c=c;break a}}a.g=Number.MAX_VALUE}a.i={}},P=[],Q=function(a,b){if(b<a.g){b+=a.f;var c=a.a[b];return c===P?a.a[b]=[]:c}if(a.c)return c=a.c[b],c===P?a.c[b]=[]:c},R=function(a,b,c){a.b||(a.b={});if(!a.b[c]){var d=Q(a,c);d&&(a.b[c]=new b(d))}return a.b[c]};
+M.prototype.h=N?function(){var a=Uint8Array.prototype.toJSON;Uint8Array.prototype.toJSON=function(){var b;void 0===b&&(b=0);if(!L){L={};for(var c="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789".split(""),d=["+/=","+/","-_=","-_.","-_"],e=0;5>e;e++){var f=c.concat(d[e].split(""));K[e]=f;for(var k=0;k<f.length;k++){var h=f[k];void 0===L[h]&&(L[h]=k)}}}b=K[b];c=[];for(d=0;d<this.length;d+=3){var n=this[d],t=(e=d+1<this.length)?this[d+1]:0;h=(f=d+2<this.length)?this[d+2]:0;k=n>>2;n=(n&
+3)<<4|t>>4;t=(t&15)<<2|h>>6;h&=63;f||(h=64,e||(t=64));c.push(b[k],b[n],b[t]||"",b[h]||"")}return c.join("")};try{return JSON.stringify(this.a&&this.a,S)}finally{Uint8Array.prototype.toJSON=a}}:function(){return JSON.stringify(this.a&&this.a,S)};var S=function(a,b){return"number"!==typeof b||!isNaN(b)&&Infinity!==b&&-Infinity!==b?b:String(b)};M.prototype.toString=function(){return this.a.toString()};var T=function(a){O(this,a)};u(T,M);var U=function(a){O(this,a)};u(U,M);var ja=function(a,b){this.c=new B(a);var c=R(b,T,5);c=new y(w,Q(c,4)||"");this.b=new ea(a,c,Q(b,4));this.a=b},ka=function(a,b,c,d){b=new T(b?JSON.parse(b):null);b=new y(w,Q(b,4)||"");C(a.c,b,3,!1,c,function(){ia(function(){F(a.b);d(!1)},function(){d(!0)},Q(a.a,2),Q(a.a,3),Q(a.a,1))})};var la=function(a,b){V(a,"internal_api_load_with_sb",function(c,d,e){ka(b,c,d,e)});V(a,"internal_api_sb",function(){F(b.b)})},V=function(a,b,c){a=l.btoa(a+b);v(a,c)},W=function(a,b,c){for(var d=[],e=2;e<arguments.length;++e)d[e-2]=arguments[e];e=l.btoa(a+b);e=l[e];if("function"==r(e))e.apply(null,d);else throw Error("API not exported.");};var X=function(a){O(this,a)};u(X,M);var Y=function(a){this.h=window;this.a=a;this.b=Q(this.a,1);this.f=R(this.a,T,2);this.g=R(this.a,U,3);this.c=!1};Y.prototype.start=function(){ma();var a=new ja(this.h.document,this.g);la(this.b,a);na(this)};
+var ma=function(){var a=function(){if(!l.frames.googlefcPresent)if(document.body){var b=document.createElement("iframe");b.style.display="none";b.style.width="0px";b.style.height="0px";b.style.border="none";b.style.zIndex="-1000";b.style.left="-1000px";b.style.top="-1000px";b.name="googlefcPresent";document.body.appendChild(b)}else l.setTimeout(a,5)};a()},na=function(a){var b=Date.now();W(a.b,"internal_api_load_with_sb",a.f.h(),function(){var c;var d=a.b,e=l[l.btoa(d+"loader_js")];if(e){e=l.atob(e);
+e=parseInt(e,10);d=l.btoa(d+"loader_js").split(".");var f=l;d[0]in f||"undefined"==typeof f.execScript||f.execScript("var "+d[0]);for(;d.length&&(c=d.shift());)d.length?f[c]&&f[c]!==Object.prototype[c]?f=f[c]:f=f[c]={}:f[c]=null;c=Math.abs(b-e);c=1728E5>c?0:c}else c=-1;0!=c&&(W(a.b,"internal_api_sb"),Z(a,Q(a.a,6)))},function(c){Z(a,c?Q(a.a,4):Q(a.a,5))})},Z=function(a,b){a.c||(a.c=!0,a=new l.XMLHttpRequest,a.open("GET",b,!0),a.send())};(function(a,b){l[a]=function(c){for(var d=[],e=0;e<arguments.length;++e)d[e-0]=arguments[e];l[a]=q;b.apply(null,d)}})("__d3lUW8vwsKlB__",function(a){"function"==typeof window.atob&&(a=window.atob(a),a=new X(a?JSON.parse(a):null),(new Y(a)).start())});}).call(this);
+
+window.__d3lUW8vwsKlB__("WyJkMTZmZGE4NDkzMTdjMWZjIixbbnVsbCxudWxsLG51bGwsImh0dHBzOi8vZnVuZGluZ2Nob2ljZXNtZXNzYWdlcy5nb29nbGUuY29tL2YvQUdTS1d4WDRqMEw2UUQzcjhmbU0zSHI2b0FOUzN4emFBOEQ4cXdfdUxuZ3BCakc5OXJ1aFRWZ1RNd2I0clROc1YwbUFlRk1qb2FNNnNRQkdoYllJcGl2WmZNUVx1MDAzZCJdCixbMjAsImRpdi1ncHQtYWQiLDEwMCwiWkRFMlptUmhPRFE1TXpFM1l6Rm1Zd1x1MDAzZFx1MDAzZCIsW251bGwsbnVsbCxudWxsLCJodHRwczovL3d3dy5nc3RhdGljLmNvbS8wZW1uL2YvcC9kMTZmZGE4NDkzMTdjMWZjLmpzP3VzcXBcdTAwM2RDQkEiXQpdCiwiaHR0cHM6Ly9mdW5kaW5nY2hvaWNlc21lc3NhZ2VzLmdvb2dsZS5jb20vbC9BR1NLV3hYYTc0bnBfVjF1dzNYTVY5RmdQS3B1cWpqdXVsQnR0WjBJTWEtcHA3WkNXQ1VkSXk1N2NQMjlmUnhQT1hZbWstdGtpWHBkNXBNS0dPclNWVnI0P2FiXHUwMDNkMSIsImh0dHBzOi8vZnVuZGluZ2Nob2ljZXNtZXNzYWdlcy5nb29nbGUuY29tL2wvQUdTS1d4VmNwQmVtbVJ6TGxLbmwyX0U3cDk0Z1J6Qm12MEVLV0NaTUJyZWUzc0dvd0VhZk4zU1FVQ1hwZTJPSmlIT0F0U3h4TURiUWw5SU1UMTFQdm9KVT9hYlx1MDAzZDJcdTAwMjZzYmZcdTAwM2QxIiwiaHR0cHM6Ly9mdW5kaW5nY2hvaWNlc21lc3NhZ2VzLmdvb2dsZS5jb20vbC9BR1NLV3hVMG45dGZVMGxFNDliV1Nzb1d5eHVxWUF5N2VzYU5zY3hyLXhKNGgyVjJPdTRGdEhmYzFaQ3BRWVpDZmFFOXJsYTREZjlnWXBsX2xZWmtzRFoxP3NiZlx1MDAzZDIiXQo=");
+  </script>
+  <meta content="currency markets, currency news, currency data, financial news, breaking news, headlines, currency information, rttnews" id="ctl00_ContentPlaceHolderHead_MetaKeywords" name="keywords"/>
+  <meta content="Read the latest Currency Market News, Currency Market Analysis and more on RTTNews" id="ctl00_ContentPlaceHolderHead_MetaDescription" name="description"/>
+  <link href="https://www.rttnews.com/list/forex-commentary.aspx" rel="canonical"/>
+  <script type="application/ld+json">
+   { "@context": "http://schema.org", "@type": "WebPage","url": "https://www.rttnews.com/list/forex-commentary.aspx","keywords": ["currency markets","currency news","currency data","financial news","breaking news","headlines","currency information","rttnews"],"description": "Read the latest Currency Market News, Currency Market Analysis and more on RTTNews"}
+  </script>
+  <meta content="164833610221655" property="fb:app_id"/>
+  <meta content="en-US" http-equiv="content-language"/>
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QYZHLRKYXD">
+  </script>
+  <script>
+   window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'G-QYZHLRKYXD');
+  </script>
+  <link href="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.css" rel="stylesheet" type="text/css"/>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.js">
+  </script>
+  <script>
+   window.addEventListener("load", function () {
+            window.cookieconsent.initialise({
+                "palette": {
+                    "popup": {
+                        "background": "#363e51"
+                    },
+                    "button": {
+                        "background": "#FEBF00"
+                    }
+                },
+                "content": {
+                    "message": "Our website uses cookies for analytics, advertising and to improve our site. By using our site you agree to our use of cookies. To find out more, including how to change your settings, see our Cookie Policy",
+                    "dismiss": "OK",
+                    "link": "Learn More",
+                    "href": "https://www.rttnews.com/Privacy.aspx"
+                }
+            })
+        });
+  </script>
+  <link href="https://cdn.rttnews.com/css/v4/controls/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+  <link href="https://cdn.rttnews.com/css/v4/controls/masterpage.css" rel="stylesheet" type="text/css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" onload="this.media='all'" rel="stylesheet" type="text/css"/>
+  <script defer="defer" language="javascript" src="https://cdn.rttnews.com/js/v3/respond.min.js" type="text/javascript">
+  </script>
+  <script src="https://www.rttnews.com/scripts/pushalert/main.js" type="text/javascript">
+  </script>
+  <link href="https://cdn.rttnews.com/css/v4/controls/siteheader.css" media="screen" rel="stylesheet" type="text/css"/>
+  <link href="https://cdn.rttnews.com/css/v3/controls/latestvideos.min.css" rel="stylesheet" type="text/css"/>
+ </head>
+ <body class="bg-light" id="ctl00_body1">
+  <script type="text/javascript">
+   window.fbAsyncInit = function () {
+            FB.init({
+                status: true,
+                cookie: true,
+                xfbml: true
+            });
+        };
+        (function (d) {
+            var js, id = 'facebook-jssdk'; if (d.getElementById(id)) { return; }
+            js = d.createElement('script'); js.id = id; js.async = true;
+            js.src = "//connect.facebook.net/en_US/all.js";
+            d.getElementsByTagName('head')[0].appendChild(js);
+        }(document));
+  </script>
+  <div id="ctl00_divFullAd">
+  </div>
+  <div class="container-menu-desktop">
+   <form action="/list/forex-commentary.aspx" id="aspnetForm" method="post" name="aspnetForm">
+    <div>
+     <input id="__VIEWSTATE" name="__VIEWSTATE" type="hidden" value="0qvW/+R+0TMRL5+JFUsdshHQVI3hQWrKEi1K1cKeVIxCykyZxX+DIGFe7bCN7y+rZmzb7+DCjVSfxVfB1PpkcXSSSLdxom01Y24f8QdTxTE="/>
+    </div>
+    <div>
+     <input id="__VIEWSTATEGENERATOR" name="__VIEWSTATEGENERATOR" type="hidden" value="964734A3"/>
+     <input id="__EVENTVALIDATION" name="__EVENTVALIDATION" type="hidden" value="0mpg3IxG1OwhxPgpOykLEiWWp5qUCsmvA9le2Hhsu6+8T3zV3WeM9zO6r26K3sPCduMLZRpv9cXUpK07UAB95p7dfB4CoLAVIMOjMzcU18h6saTEYbXnVCstngjRN2ld"/>
+    </div>
+    <div class="container-xl bg-white">
+     <div class="wrap-header-mobile">
+      <div class="row">
+       <div class="col-2 col-s-2 col-sm-2">
+        <div class="pt-2">
+         <button aria-controls="offcanvasWithBothOptions" aria-label="Menu" class="btn btn-lg btn-primary bg-white right-align p-2" data-bs-target="#offcanvasWithBothOptions" data-bs-toggle="offcanvas" type="button">
+          <span class="navbar-toggler-icon">
+          </span>
+         </button>
+        </div>
+       </div>
+       <div class="col-10 col-s-10 col-sm-10 text-center">
+        <a href="https://www.rttnews.com">
+         <img alt="LOGO" src="https://cdn.rttnews.com/images/v2/RTTNews-Main_logo.jpg"/>
+        </a>
+       </div>
+      </div>
+     </div>
+     <div aria-labelledby="offcanvasWithBothOptionsLabel" class="offcanvas offcanvas-start" data-bs-scroll="true" id="offcanvasWithBothOptions" tabindex="-1">
+      <div class="offcanvas-header">
+       <a class="navbar-brand" href="https://www.rttnews.com">
+        <img alt="LOGO" src="https://cdn.rttnews.com/images/v2/RTTNews-Main_logo.jpg"/>
+       </a>
+       <button aria-label="Close" class="btn-close fs-4" data-bs-dismiss="offcanvas" type="button">
+       </button>
+      </div>
+      <div class="offcanvas-body fs-6">
+       <div class="pb-3">
+        <input class="w-75 h-10 fs-6" id="txtKeywordSearchMob" maxlength="50" placeholder="Search Articles By Symbol" type="text"/>
+        <input class="btn btn-primary bg-primary text-white" id="btnSearchArticleMob" onclick="return validateSearchMob()" type="button" value="Search"/>
+       </div>
+       <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingOne">
+          <button aria-controls="collapseOne" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#collapseOne" data-bs-toggle="collapse" type="button">
+           Business
+          </button>
+         </h2>
+         <div aria-labelledby="headingOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseOne">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/business.aspx">
+             Business
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/rttheadlines.aspx">
+             Latest Headlines
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/top-story.aspx">
+             Top Stories
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/breaking-news.aspx">
+             Breaking News
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/earnings.aspx">
+             Earnings
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/biotechnology.aspx">
+             Biotech
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/investors.aspx">
+             Investors
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/stock-alerts.aspx?utm_source=rttnews&amp;utm_campaign=stockalertmenu">
+             Stock Alerts
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/ipos.aspx">
+             IPOs
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/mergers.aspx">
+             M&amp;A
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/canadian-news.aspx">
+             Canadian
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/uk-top-story.aspx">
+             UK
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/ws-events.aspx">
+             Wallstreet Events
+            </a>
+           </li>
+           <li class="list-group-item p-0">
+            <div class="accordion" id="sub1">
+             <div class="accordion-item">
+              <h2 class="accordion-header" id="sub1headingOne">
+               <button aria-controls="sub1collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#sub1collapseOne" data-bs-toggle="collapse" type="button">
+                Industry News
+               </button>
+              </h2>
+              <div aria-labelledby="sub1headingOne" class="accordion-collapse collapse" data-bs-parent="#sub1" id="sub1collapseOne">
+               <ul class="list-group">
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industries.aspx">
+                  Industry News
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industrynews.aspx?industry=technology">
+                  Technology
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Software">
+                  Software
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Banking">
+                  Banking
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Automotive">
+                  Automotive
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Energy">
+                  Energy
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/content/industries.aspx">
+                  More
+                 </a>
+                </li>
+               </ul>
+              </div>
+             </div>
+            </div>
+           </li>
+           <li class="list-group-item p-0">
+            <div class="accordion" id="sub2">
+             <div class="accordion-item">
+              <h2 class="accordion-header" id="sub2headingOne">
+               <button aria-controls="sub2collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#sub2collapseOne" data-bs-toggle="collapse" type="button">
+                Corp. Calendars
+               </button>
+              </h2>
+              <div aria-labelledby="sub2headingOne" class="accordion-collapse collapse" data-bs-parent="#sub2" id="sub2collapseOne">
+               <ul class="list-group">
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/calendar/dividend.aspx">
+                  Dividends
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/stocksplits.aspx">
+                  Stock Splits
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/stockbuybacks.aspx">
+                  Buybacks
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/conferencecalls.aspx">
+                  Conference Calls
+                 </a>
+                </li>
+               </ul>
+              </div>
+             </div>
+            </div>
+           </li>
+           <li class="list-group-item p-0">
+            <div class="accordion" id="sub3">
+             <div class="accordion-item">
+              <h2 class="accordion-header" id="sub3headingOne">
+               <button aria-controls="sub3collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#sub3collapseOne" data-bs-toggle="collapse" type="button">
+                Earnings Calendar
+               </button>
+              </h2>
+              <div aria-labelledby="sub3headingOne" class="accordion-collapse collapse" data-bs-parent="#sub3" id="sub3collapseOne">
+               <ul class="list-group">
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/calendar/earnings.aspx">
+                  Earnings Calendar
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/calendar/positiveearningsannouncement.aspx">
+                  Pos Pre-announcements
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/calendar/profitwarnings.aspx">
+                  Profit Warnings
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/earnings/positivesurprises.aspx">
+                  Positive Surprise
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/earnings/negativesurprises.aspx">
+                  Negative Surprise
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/earnings/latestearnings.aspx">
+                  Latest Earnings
+                 </a>
+                </li>
+               </ul>
+              </div>
+             </div>
+            </div>
+           </li>
+           <li class="list-group-item p-0">
+            <div class="accordion" id="sub4">
+             <div class="accordion-item">
+              <h2 class="accordion-header" id="sub4headingOne">
+               <button aria-controls="sub4collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#sub4collapseOne" data-bs-toggle="collapse" type="button">
+                FDA Calendars
+               </button>
+              </h2>
+              <div aria-labelledby="sub4headingOne" class="accordion-collapse collapse" data-bs-parent="#sub4" id="sub4collapseOne">
+               <ul class="list-group">
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/fdacalendar.aspx">
+                  Drug Approvals
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/clinicaltrialcalendar.aspx">
+                  Clinical Trial Calendar
+                 </a>
+                </li>
+               </ul>
+              </div>
+             </div>
+            </div>
+           </li>
+           <li class="list-group-item p-0">
+            <div class="accordion" id="sub5">
+             <div class="accordion-item">
+              <h2 class="accordion-header" id="sub5headingOne">
+               <button aria-controls="sub5collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#sub5collapseOne" data-bs-toggle="collapse" type="button">
+                Ratings Changes
+               </button>
+              </h2>
+              <div aria-labelledby="sub5headingOne" class="accordion-collapse collapse" data-bs-parent="#sub5" id="sub5collapseOne">
+               <ul class="list-group">
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/upgrades.aspx">
+                  Upgrades
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/downgrades.aspx">
+                  Downgrades
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/coverageinitiate.aspx">
+                  Cov Initiations
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/corpinfo/coveragereiterate.aspx">
+                  Cov. Reiterated
+                 </a>
+                </li>
+               </ul>
+              </div>
+             </div>
+            </div>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingTwo">
+          <button aria-controls="collapseTwo" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseTwo" data-bs-toggle="collapse" type="button">
+           Economy
+          </button>
+         </h2>
+         <div aria-labelledby="headingTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseTwo">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/economicnews.aspx">
+             Economic News
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/us-economic-news.aspx">
+             US
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/european-economic-news.aspx">
+             Europe
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/asian-economic-news.aspx">
+             Asia
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/global-economic-news.aspx">
+             Global
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/corpinfo/economiccalendar.aspx">
+             Economic Calendar
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/economic-scorecard/world-rank/gdp/highest-performance.aspx">
+             Economic Scorecard
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingThree">
+          <button aria-controls="collapseThree" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseThree" data-bs-toggle="collapse" type="button">
+           Cryptocurrency
+          </button>
+         </h2>
+         <div aria-labelledby="headingThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseThree">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/cryptocurrency.aspx?utm_source=rttnews&amp;utm_campaign=crypmenu">
+             Crypto
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/cryptocurrency.aspx?utm_source=rttnews&amp;utm_campaign=crypmenu">
+             Cryptocurrency
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/blockchain.aspx?utm_source=rttnews&amp;utm_campaign=crypmenu">
+             Blockchain
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingFour">
+          <button aria-controls="collapseFour" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseFour" data-bs-toggle="collapse" type="button">
+           Markets
+          </button>
+         </h2>
+         <div aria-labelledby="headingFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseFour">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/markets.aspx">
+             Markets
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/marketanalysis.aspx">
+             Morning Mkt Analysis
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/us-commentary.aspx">
+             US Commentary
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/european-commentary.aspx">
+             European Commentary
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/asian-commentary.aspx">
+             Asian Commentary
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/canadian-commentary.aspx">
+             Canadian Commentary
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/indian-commentary.aspx">
+             Indian Commentary
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/commodities.aspx">
+             Commodities
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/us-treasury-markets.aspx">
+             Bonds
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/forex-commentary.aspx">
+             Currencies
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingFive">
+          <button aria-controls="collapseFive" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseFive" data-bs-toggle="collapse" type="button">
+           Politics
+          </button>
+         </h2>
+         <div aria-labelledby="headingFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseFive">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/political.aspx">
+             Politics
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/us-political-news.aspx">
+             US
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/political-news.aspx">
+             World
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/white-house.aspx">
+             White House
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/us-election.aspx">
+             Elections
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/general-news.aspx">
+             General News
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingSix">
+          <button aria-controls="collapseSix" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseSix" data-bs-toggle="collapse" type="button">
+           Forex
+          </button>
+         </h2>
+         <div aria-labelledby="headingSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseSix">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/forex.aspx">
+             Forex
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/forex-top-story.aspx">
+             FX Top Stories
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/forex-commentary.aspx">
+             Currency Analysis
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/currency-markets.aspx">
+             Currency Alerts
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/corpinfo/economiccalendar.aspx">
+             Economic Calendar
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/economic-scorecard/world-rank/gdp/highest-performance.aspx">
+             Economic Scorecard
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingSeven">
+          <button aria-controls="collapseSeven" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseSeven" data-bs-toggle="collapse" type="button">
+           Health
+          </button>
+         </h2>
+         <div aria-labelledby="headingSeven" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseSeven">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/health.aspx">
+             Health
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/coronavirus.aspx">
+             Coronavirus
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/corpinfo/covid-19-drugs-in-development.aspx">
+             COVID-19 Calendar
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/diet-nutrition-fitness.aspx">
+             Diet &amp; Fitness
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/cannabis.aspx">
+             Cannabis
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/kids-health.aspx">
+             Kids Health
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/mens-health.aspx">
+             Men's Health
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/womens-health.aspx">
+             Women's Health
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/cancer.aspx">
+             Cancer News
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/drug-development.aspx">
+             Drug Development
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/mental-health.aspx">
+             Mental Health
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingNine">
+          <a class="accordion-button collapsed" href="https://www.rttnews.com/content/slideshow.aspx">
+           Slide Shows
+          </a>
+         </h2>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingTen">
+          <button aria-controls="collapseTen" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseTen" data-bs-toggle="collapse" type="button">
+           Entertainment
+          </button>
+         </h2>
+         <div aria-labelledby="headingTen" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseTen">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/entertainment.aspx">
+             Entertainment
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/list/entertainment-top-story.aspx">
+             Top Stories
+            </a>
+           </li>
+           <li class="list-group-item p-0">
+            <div class="accordion" id="sub6">
+             <div class="accordion-item">
+              <h2 class="accordion-header" id="sub6headingOne">
+               <button aria-controls="sub6collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#sub6collapseOne" data-bs-toggle="collapse" type="button">
+                Music news
+               </button>
+              </h2>
+              <div aria-labelledby="sub6headingOne" class="accordion-collapse collapse" data-bs-parent="#sub6" id="sub6collapseOne">
+               <ul class="list-group">
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/pop-music.aspx">
+                  Pop
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/rock-music.aspx">
+                  Rock
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/classic-rock-music.aspx">
+                  Classic Rock
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/rap-music.aspx">
+                  Rap/Hip-Hop
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/country-music.aspx">
+                  Country
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/alternative-music.aspx">
+                  Alternative
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/oldies-music.aspx">
+                  Oldies
+                 </a>
+                </li>
+                <li class="list-group-item">
+                 <a href="https://www.rttnews.com/list/music.aspx">
+                  All Genre
+                 </a>
+                </li>
+               </ul>
+              </div>
+             </div>
+            </div>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingEleven">
+          <button aria-controls="collapseEleven" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseEleven" data-bs-toggle="collapse" type="button">
+           Content Licensing
+          </button>
+         </h2>
+         <div aria-labelledby="headingEleven" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseEleven">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/contentlicensing.aspx">
+             Content Licensing
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/newsfeeds.aspx">
+             Newswires &amp; Feeds
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/contentsyndication.aspx">
+             Content Syndication
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/digitalsignage.aspx">
+             Digital Signage Services
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/radionewsservices.aspx">
+             Radio News Services
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingTwelve">
+          <button aria-controls="collapseTwelve" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseTwelve" data-bs-toggle="collapse" type="button">
+           Premium Services
+          </button>
+         </h2>
+         <div aria-labelledby="headingTwelve" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseTwelve">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/products/services.aspx">
+             Premium
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/products/rttintelligentinvestor.aspx">
+             Intelligent Investor
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/products/biotechinvestor.aspx?utm_source=rttnews&amp;utm_campaign=desktopmenu">
+             Biotech Investor
+             <span class="imgNew1">
+              NEW
+             </span>
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/products/login.aspx">
+             Login
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <div class="accordion-item">
+         <h2 class="accordion-header" id="headingEight">
+          <button aria-controls="collapseEight" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#collapseEight" data-bs-toggle="collapse" type="button">
+           More
+          </button>
+         </h2>
+         <div aria-labelledby="headingEight" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseEight">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/content/latest-videos.aspx">
+             Latest News Videos
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/widget/getwidget.aspx">
+             Free Content
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/rss/rssarticlelist.aspx">
+             RSS Feeds
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/press-releases/list.aspx">
+             Press Releases
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/articlesearch.aspx">
+             Search
+            </a>
+           </li>
+           <li class="list-group-item">
+            <a href="https://www.rttnews.com/contactus.aspx">
+             Contact Us
+            </a>
+           </li>
+          </ul>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="wrap-logo">
+      <div class="logo">
+       <a href="https://www.rttnews.com">
+        <img alt="LOGO" src="https://cdn.rttnews.com/images/v2/RTTNews-Main_logo.jpg"/>
+       </a>
+      </div>
+      <div class="banner-header overflow-hidden text-center" id="ctl00_SiteHeader_divTopBanner">
+       <!-- /21809114589/marketarticlelist_rtt_728x90_atf -->
+       <div id="div-gpt-ad-1568201729686-0" style="width: 728px; height: 90px;">
+        <script>
+         googletag.cmd.push(function() { googletag.display('div-gpt-ad-1568201729686-0'); });
+        </script>
+       </div>
+      </div>
+     </div>
+     <div class="wrap-main-nav">
+      <div class="main-nav show-main-nav">
+       <nav class="menu-desktop">
+        <ul class="main-menu">
+         <li class="mega-menu-item" id="ctl00_SiteHeader_MP1">
+          <a href="https://www.rttnews.com/content/business.aspx" id="lnkBusiness">
+           Business
+          </a>
+          <div class="sub-mega-menu">
+           <div class="row w-100 pt-3 pb-3">
+            <div class="col">
+             <span class="fw-semibold fs-5 no-underline text-black ps-3">
+              Corp. News
+             </span>
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/content/rttheadlines.aspx" id="lnkLatestHeadline">
+                Latest Headlines
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/biotechnology.aspx" id="lnkBioTech">
+                Biotech
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/investors.aspx" id="lnkInvestors">
+                Investors
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/stock-alerts.aspx?utm_source=rttnews&amp;utm_campaign=stockalertmenu" id="lnkStockAlerts">
+                Stock Alerts
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/ipos.aspx" id="lnkIPOs">
+                IPOs
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/mergers.aspx" id="lnkMerger">
+                M&amp;A
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <span class="fw-semibold fs-5 no-underline text-black ps-3">
+             </span>
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/top-story.aspx" id="lnkTopstories">
+                Top Stories
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/breaking-news.aspx" id="lnkBreakingnews">
+                Breaking News
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/earnings.aspx" id="lnkEarning">
+                Earnings
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/canadian-news.aspx" id="lnkCanadian">
+                Canadian
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/uk-top-story.aspx" id="lnkUKnews">
+                UK
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/ws-events.aspx" id="lnkWallstreet">
+                Wallstreet Events
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <a class="fw-semibold fs-5 text-black" href="https://www.rttnews.com/content/industries.aspx" id="lnkIndustryNews">
+              Industry News
+             </a>
+             <ul class="mega-submenu ps-0">
+              <li>
+               <a href="https://www.rttnews.com/content/industrynews.aspx?industry=technology" id="lnkindtechnology">
+                Technology
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Software" id="lnkindSoftware">
+                Software
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Banking" id="lnkindBanking">
+                Banking
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Automotive" id="lnkindAutomotive">
+                Automotive
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/industrynews.aspx?industry=Energy" id="lnkindEnergy">
+                Energy
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/content/industries.aspx" id="lnkindMore">
+                More
+                <i class="bi bi-arrow-right">
+                </i>
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <span class="fw-semibold fs-5 no-underline text-black">
+              Corp. Calendars
+             </span>
+             <ul class="mega-submenu ps-0">
+              <li>
+               <a href="https://www.rttnews.com/calendar/dividend.aspx" id="lnkDividends">
+                Dividends
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/stocksplits.aspx" id="lnkStockSplits">
+                Stock Splits
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/stockbuybacks.aspx" id="lnkStockBuyBack">
+                Buybacks
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/conferencecalls.aspx" id="lnkConfCall">
+                Conference Calls
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <span class="fw-semibold fs-5 no-underline text-black">
+              Earnings Calendar
+             </span>
+             <ul class="mega-submenu ps-0">
+              <li>
+               <a href="https://www.rttnews.com/calendar/earnings.aspx" id="lnkUpcoming">
+                Earnings Calendar
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/calendar/positiveearningsannouncement.aspx" id="lnkPositiveAnnc">
+                Pos Pre-announcements
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/calendar/profitwarnings.aspx" id="lnkNegativeAnnc">
+                Profit Warnings
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/earnings/positivesurprises.aspx" id="lnkPosSurprise">
+                Positive Surprise
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/earnings/negativesurprises.aspx" id="lnkNegSurprise">
+                Negative Surprise
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/earnings/latestearnings.aspx" id="A106">
+                Latest Earnings
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col">
+             <span class="fw-semibold fs-5 no-underline text-black">
+              FDA Calendars
+             </span>
+             <ul class="mega-submenu ps-0">
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/fdacalendar.aspx" id="lnkFDACalendar">
+                Drug Approvals
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/clinicaltrialcalendar.aspx" id="lnkCTC">
+                Clinical Trial Calendar
+               </a>
+              </li>
+             </ul>
+             <span class="fw-semibold fs-5 no-underline text-black">
+              Ratings Changes
+             </span>
+             <ul class="mega-submenu ps-0">
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/upgrades.aspx" id="lnkUpgrades">
+                Upgrades
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/downgrades.aspx" id="lnkDowngrades">
+                Downgrades
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/coverageinitiate.aspx" id="lnkCoverageInitiate">
+                Cov Initiations
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/coveragereiterate.aspx" id="lnkCoverageReiterated">
+                Cov. Reiterated
+               </a>
+              </li>
+             </ul>
+            </div>
+           </div>
+          </div>
+         </li>
+         <li class="main-menu" id="ctl00_SiteHeader_MP2">
+          <a href="https://www.rttnews.com/content/economicnews.aspx" id="lnkEconomicNews">
+           Economy
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/list/us-economic-news.aspx" id="lnkUSEconomicnews">
+             US
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/european-economic-news.aspx" id="lnkEuropeanEco">
+             Europe
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/asian-economic-news.aspx" id="lnkAsianEconomic">
+             Asia
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/global-economic-news.aspx" id="lnkGlobalEconomic">
+             Global
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/corpinfo/economiccalendar.aspx" id="lnkEcoCalendar">
+             Economic Calendar
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/economic-scorecard/world-rank/gdp/highest-performance.aspx" id="lnkEcoScorecard">
+             Economic Scorecard
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li id="ctl00_SiteHeader_MP13">
+          <a href="https://www.rttnews.com/content/cryptocurrency.aspx?utm_source=rttnews&amp;utm_campaign=crypmenu" id="A79">
+           Crypto
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/list/cryptocurrency.aspx?utm_source=rttnews&amp;utm_campaign=crypmenu" id="A109">
+             Cryptocurrency
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/blockchain.aspx?utm_source=rttnews&amp;utm_campaign=crypmenu" id="A110">
+             Blockchain
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="mega-menu-item" id="ctl00_SiteHeader_MP3">
+          <a href="https://www.rttnews.com/content/markets.aspx" id="lnkMarkets">
+           Markets
+          </a>
+          <div class="sub-mega-menu">
+           <div class="row w-100 pt-3 pb-3">
+            <span class="fw-semibold fs-5 no-underline text-black ps-4">
+             Market News
+            </span>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/content/marketanalysis.aspx" id="lnkDailyMarketAnalysis">
+                Morning Mkt Analysis
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/us-commentary.aspx" id="lnkUSCommentary">
+                US Commentary
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/european-commentary.aspx" id="lnkEuropeCommentary">
+                European Commentary
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/asian-commentary.aspx" id="lnkAsianCommentary">
+                Asian Commentary
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/canadian-commentary.aspx" id="lnkCanadianCommentary">
+                Canadian Commentary
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/indian-commentary.aspx" id="lnkIndianCommentary">
+                Indian Commentary
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col">
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/commodities.aspx" id="lnkCommodities">
+                Commodities
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/us-treasury-markets.aspx" id="lnkBond">
+                Bonds
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/forex-commentary.aspx" id="lnkCurrency">
+                Currencies
+               </a>
+              </li>
+             </ul>
+            </div>
+           </div>
+          </div>
+         </li>
+         <li id="ctl00_SiteHeader_MP4">
+          <a href="https://www.rttnews.com/content/political.aspx" id="lnkPolitics">
+           Politics
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/list/us-political-news.aspx" id="lnkPoliticalUS">
+             US
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/political-news.aspx" id="lnkPoliticalWorld">
+             World
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/white-house.aspx" id="lnkWhiteHouse">
+             White House
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/us-election.aspx" id="lnkElection">
+             Elections
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/general-news.aspx" id="lnkGeneral">
+             General News
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li id="ctl00_SiteHeader_MP5">
+          <a href="https://www.rttnews.com/content/forex.aspx" id="lnkForex">
+           Forex
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/list/forex-top-story.aspx" id="lnkForexTopStories">
+             FX Top Stories
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/forex-commentary.aspx" id="lnkCurrencyAnalysis">
+             Currency Analysis
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/list/currency-markets.aspx" id="lnkCurrencyAlerts">
+             Currency Alerts
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/corpinfo/economiccalendar.aspx" id="lnkForexEcoCal">
+             Economic Calendar
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/economic-scorecard/world-rank/gdp/highest-performance.aspx" id="lnkEcoScorecard1">
+             Economic Scorecard
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="mega-menu-item" id="ctl00_SiteHeader_MP6">
+          <a href="https://www.rttnews.com/content/health.aspx" id="lnkHealth">
+           Health
+          </a>
+          <div class="sub-mega-menu">
+           <div class="row w-100 pt-3 pb-3">
+            <span class="fw-semibold fs-5 no-underline text-black ps-4">
+             Health News
+            </span>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/coronavirus.aspx" id="A25">
+                Coronavirus
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/corpinfo/covid-19-drugs-in-development.aspx" id="A81">
+                COVID-19 Calendar
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/diet-nutrition-fitness.aspx" id="lnkHDiet">
+                Diet &amp; Fitness
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/cannabis.aspx" id="A72">
+                Cannabis
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/kids-health.aspx" id="lnkHKids">
+                Kids Health
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/mens-health.aspx" id="lnkMen">
+                Men's Health
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/womens-health.aspx" id="lnkWomen">
+                Women's Health
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col">
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/cancer.aspx" id="lnkHCancer">
+                Cancer News
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/drug-development.aspx" id="lnkHDrug">
+                Drug Development
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/mental-health.aspx" id="lnkHMental">
+                Mental Health
+               </a>
+              </li>
+             </ul>
+            </div>
+           </div>
+          </div>
+         </li>
+         <li id="ctl00_SiteHeader_MP12">
+          <a href="https://www.rttnews.com/content/slideshow.aspx" id="lnkSlideshow">
+           Slide Shows
+          </a>
+         </li>
+         <li class="mega-menu-item" id="ctl00_SiteHeader_MP8">
+          <a href="https://www.rttnews.com/content/entertainment.aspx" id="lnkEntertainment">
+           Entertainment
+          </a>
+          <div class="sub-mega-menu">
+           <div class="row w-100 pt-3 pb-3">
+            <div class="col border border-top-0 border-start-0 border-bottom-0">
+             <span class="fw-semibold fs-5 no-underline text-black ps-3">
+              Entertainment News
+             </span>
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/entertainment-top-story.aspx" id="lnkEntTopStories">
+                Top Stories
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col">
+             <span class="fw-semibold fs-5 no-underline text-black ps-3">
+              Music News
+             </span>
+             <ul class="mega-submenu">
+              <li>
+               <a href="https://www.rttnews.com/list/pop-music.aspx" id="lnkPop">
+                Pop
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/rock-music.aspx" id="lnkRock">
+                Rock
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/classic-rock-music.aspx" id="lnkClassicRock">
+                Classic Rock
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/rap-music.aspx" id="lnkHipHop">
+                Rap/Hip-Hop
+               </a>
+              </li>
+             </ul>
+            </div>
+            <div class="col">
+             <ul class="mega-submenu">
+              <span class="fw-semibold fs-5 no-underline text-black ps-3">
+              </span>
+              <li>
+               <a href="https://www.rttnews.com/list/country-music.aspx" id="lnkCountry">
+                Country
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/alternative-music.aspx" id="lnkAlternative">
+                Alternative
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/oldies-music.aspx" id="lnkOldies">
+                Oldies
+               </a>
+              </li>
+              <li>
+               <a href="https://www.rttnews.com/list/music.aspx" id="lnkAllGenre">
+                All Genre
+               </a>
+              </li>
+             </ul>
+            </div>
+           </div>
+          </div>
+         </li>
+         <li id="ctl00_SiteHeader_MP9">
+          <a href="https://www.rttnews.com/contentlicensing.aspx" id="lnkContentPart">
+           Content Licensing
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/newsfeeds.aspx" id="lnkNewsWire">
+             Newswires &amp; Feeds
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/contentsyndication.aspx" id="lnkWebContent">
+             Content Syndication
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/digitalsignage.aspx" id="lnkDigital">
+             Digital Signage Services
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/radionewsservices.aspx" id="lnkRadio">
+             Radio News Services
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li id="ctl00_SiteHeader_MP10">
+          <a href="https://www.rttnews.com/products/services.aspx" id="lnkPremium">
+           Premium
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/products/rttintelligentinvestor.aspx" id="A115">
+             Intelligent Investor
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/products/biotechinvestor.aspx?utm_source=rttnews&amp;utm_campaign=desktopmenu" id="A83">
+             Biotech Investor
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/products/login.aspx" id="lnkProductLogin">
+             Login
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li id="ctl00_SiteHeader_MP11">
+          <a>
+           More
+          </a>
+          <ul class="sub-menu">
+           <li>
+            <a href="https://www.rttnews.com/content/latest-videos.aspx" id="lnkNewsvideo">
+             Latest News Videos
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/widget/getwidget.aspx" id="lnkFreeCont">
+             Free Content
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/rss/rssarticlelist.aspx" id="lnkRSSFeed">
+             RSS Feeds
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/press-releases/list.aspx" id="lnkPR2">
+             Press Releases
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/articlesearch.aspx" id="lnkSearch">
+             Search
+            </a>
+           </li>
+           <li>
+            <a href="https://www.rttnews.com/contactus.aspx" id="A62">
+             Contact Us
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="mega-menu-item" id="lstSearchicon" style="padding-left:5px;border-left:1px solid">
+          <a class="fs-4 search-icon">
+           <i class="bi bi-search">
+           </i>
+          </a>
+          <div class="sub-mega-menu">
+           <div class="row w-100 pt-5 pb-5">
+            <div class="col text-center">
+             <input class="w-50 h-100 fs-6" id="txtKeywordSearch" maxlength="50" placeholder="Search Articles By Symbol" type="text"/>
+             <input class="btn btn-primary bg-primary text-white" id="btnSearchArticle" onclick="return validateSearch()" type="button" value="Search"/>
+            </div>
+           </div>
+          </div>
+         </li>
+        </ul>
+       </nav>
+      </div>
+     </div>
+     <script type="text/javascript">
+      function validateSearch() {
+        var oText = $("#txtKeywordSearch");
+        var strlocation = "https://www.rttnews.com/";
+        if (oText.val().trim().length >= 3) {
+            window.location.href = strlocation + "articlesearch.aspx?symbol=" + encodeURIComponent(oText.val().trim());
+        }
+        else {
+            alert("Minimum 3 character required for searching articles.");
+            return false;
+        }
+
+    }
+    document.getElementById("txtKeywordSearch").addEventListener("keypress", function (event) {
+        if (event.keyCode === 13) {
+            validateSearch();
+            event.preventDefault();
+        }
+    });
+    function validateSearchMob() {
+        var oText = $("#txtKeywordSearchMob");
+        var strlocation = "https://www.rttnews.com/";
+        if (oText.val().trim().length >= 3) {
+            window.location.href = strlocation + "articlesearch.aspx?symbol=" + encodeURIComponent(oText.val().trim());
+        }
+        else {
+            alert("Minimum 3 character required for searching articles.");
+            return false;
+        }
+
+    }
+    document.getElementById("txtKeywordSearchMob").addEventListener("keypress", function (event) {
+        if (event.keyCode === 13) {
+            validateSearchMob();
+            event.preventDefault();
+        }
+    });
+     </script>
+    </div>
+    <div class="container-xl bg-white pb-5" id="mainlayout">
+     <div class="row pt-1 bg-white border-bottom">
+      <div class="col-12 col-sm-12 col-md-8 col-lg-8 col-xl-8 col-xxl-8">
+       <h1 class="primary-color mb-0 text-capitalize" id="ctl00_CPI_lblHead">
+        currencies
+       </h1>
+      </div>
+      <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 col-xxl-4 mb-4 mb-md-0">
+       <div class="d-flex flex-row fs-5 justify-content-md-end align-items-baseline cpt-2">
+        <div class="mx-2 social-btn">
+         <a class="shadow-sm p-2 cpt-2 text-secondary" href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.rttnews.com%2flist%2fforex-commentary.aspx" onclick="window.open(this.href, 'facebookwindow','left=20,top=20,width=600,height=700,toolbar=0,resizable=1'); return false;" target="_blank">
+          <i class="bi bi-facebook">
+          </i>
+         </a>
+        </div>
+        <div class="mx-2 social-btn">
+         <a class="shadow-sm p-2 cpt-2 text-secondary" href="https://twitter.com/intent/tweet?url=https%3a%2f%2fwww.rttnews.com%2flist%2fforex-commentary.aspx&amp;text=" onclick="window.open(this.href, 'twitterwindow','left=20,top=20,width=600,height=300,toolbar=0,resizable=1'); return false;">
+          <i class="bi bi-twitter-x">
+          </i>
+         </a>
+        </div>
+        <div class="mx-2 social-btn">
+         <a class="shadow-sm p-2 cpt-2 text-secondary" href="http://www.linkedin.com/shareArticle?url=https%3a%2f%2fwww.rttnews.com%2flist%2fforex-commentary.aspx&amp;title=&amp;summary=&amp;submitted-image-url=https%3a%2f%2fcdn.rttnews.com%2fimages%2fv4%2fRTTNews-logo-512x512.png" onclick="window.open(this.href, 'linkedinwindow','left=20,top=20,width=600,height=600,toolbar=0,resizable=1'); return false;" target="_blank">
+          <i class="bi bi-linkedin">
+          </i>
+         </a>
+        </div>
+        <div class="mx-2 social-btn">
+         <a class="wa_btn" data-href="https://www.rttnews.com/list/forex-commentary.aspx" data-text="" href="whatsapp://send" style="display:none;">
+          <i class="bi bi-whatsapp">
+          </i>
+         </a>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="row pt-3">
+      <div class="col-12 col-sm-12 col-md-8 col-lg-8 col-xl-8 col-xxl-8">
+       <ul class="list-group">
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3628839/canadian-dollar-rises-amid-surging-oil-prices.aspx?type=fcom">
+          Canadian Dollar Rises Amid Surging Oil Prices
+         </a>
+         <span class="spn-artdate d-block">
+          March 09, 2026 01:11 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Canadian dollar strengthened against other major currencies in the Asian session on Monday, as crude oil prices rise by more than 25 percent after the U.S. and Israel attacked multiple Iranian oil depots.
+
+Israel intensified air strikes on Iran, while the U.S. said its attacks on Iran are going...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3628571/yen-falls-amid-boj-policy-uncertainty.aspx?type=fcom">
+          <img alt="jpy 06mar2026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/march/jpy-06mar2026-lg.jpg" hspace="5" runat="server" src="" title="jpy 06mar2026 lg" vspace="2">
+           Yen Falls Amid BoJ Policy Uncertainty
+          </img>
+         </a>
+         <span class="spn-artdate d-block">
+          March 06, 2026 03:28 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Japanese yen weakened against other major currencies in the Asian session on Friday, as the market investors expect the Bank of Japan (BoJ) to maintain stable interest rates for an extended length of time in the midst of Middle East crises involving the United States (US), Israel, and Iran.
+
+Despite...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3628155/indian-rupee-rises-to-3-day-high-against-u-s-dollar.aspx?type=fcom">
+          <img alt="inr 05032026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/march/inr-05032026-lg.jpg" hspace="5" runat="server" src="" title="inr 05032026 lg" vspace="2">
+           Indian Rupee Rises To 3-day High Against U.S. Dollar
+          </img>
+         </a>
+         <span class="spn-artdate d-block">
+          March 05, 2026 05:10 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Indian rupee strengthened against the U.S. dollar in the European session on Thursday, as traders speculate the Reserve Bank of India (RBI) is likely to have intervened in the foreign exchange market.
+
+The anticipation came after huge outflow of foreign capital from the Indian stock market and...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3627240/pound-slides-as-mid-east-tensions-rise.aspx?type=fcom">
+          <img alt="gbp 03032026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/march/gbp-03032026-lg.jpg" hspace="5" runat="server" src="" title="gbp 03032026 lg" vspace="2">
+           Pound Slides As Mid East Tensions Rise
+          </img>
+         </a>
+         <span class="spn-artdate d-block">
+          March 03, 2026 06:13 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The British pound weakened against other major currencies in the European session on Tuesday, as escalating Middle East tensions spurred risk aversion in financial markets.
+
+A prolonged conflict in the Middle East and a persistent fall in oil and gas supplies from the region could cause a "substantial...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3627191/australian-dollar-rises-as-rba-bullock-s-comments-spur-rba-rate-hike-bets.aspx?type=fcom">
+          <img alt="aud 03032026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/march/aud-03032026-lg.jpg" hspace="5" runat="server" src="" title="aud 03032026 lg" vspace="2"/>
+          Australian Dollar Rises As RBA Bullock's Comments Spur RBA Rate-hike Bets
+         </a>
+         <span class="spn-artdate d-block">
+          March 03, 2026 03:27 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Australian dollar strengthened against other major currencies in the Asian session on Tuesday, as the comments by the Reserve Bank of Australia (RBA) Governor Michele Bullock about the outlook for monetary policy spurred rate-hike bets.
+
+Earlier in the day, the RBA Bullock stated, "Board uncertain...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3626763/u-s-dollar-rises-on-escalating-geopolitical-tensions.aspx?type=fcom">
+          <img alt="usd 02032026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/march/usd-02032026-lg.jpg" hspace="5" runat="server" src="" title="usd 02032026 lg" vspace="2"/>
+          U.S. Dollar Rises On Escalating Geopolitical Tensions
+         </a>
+         <span class="spn-artdate d-block">
+          March 02, 2026 05:22 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The U.S. dollar strengthened against other major currencies in the European session on Monday, as investors closely monitored escalating West Asian tensions.
+
+The conflict in the region escalated further today after Israel launched airstrikes on Hezbollah targets in Beirut and other parts of Lebanon...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3625461/pound-slides-amid-boe-rate-cut-speculations.aspx?type=fcom">
+          <img alt="gbp 26022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/gbp-26022026-lg.jpg" hspace="5" runat="server" src="" title="gbp 26022026 lg" vspace="2"/>
+          Pound Slides Amid BoE Rate Cut Speculations
+         </a>
+         <span class="spn-artdate d-block">
+          February 26, 2026 06:26 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The British pound weakened against other major currencies in the European session on Thursday, as a recent softer-than-expected U.K. inflation data bolstered expectations among traders that the Bank of England (BoE) will cut rates at its March 19 meeting.
+
+Recently, the U.K. Consumer Price Index (CPI)...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3625324/u-s-dollar-falls-amid-ongoing-uncertainty-on-us-trade-policy-outlook.aspx?type=fcom">
+          <img alt="usd 26022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/usd-26022026-lg.jpg" hspace="5" runat="server" src="" title="usd 26022026 lg" vspace="2"/>
+          U.S. Dollar Falls Amid Ongoing Uncertainty On US Trade Policy Outlook
+         </a>
+         <span class="spn-artdate d-block">
+          February 26, 2026 03:30 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The U.S. dollar weakened against other major currencies in the Asian session on Thursday, as traders remain concerned over a potential military conflict between the United States and Iran as well as the ongoing uncertainty about US President Donald Trump's tariff policies.
+
+The Supreme Court's (SC)...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3624807/yen-falls-on-delayed-boj-rate-hike-speculations.aspx?type=fcom">
+          <img alt="jpy 25022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/jpy-25022026-lg.jpg" hspace="5" runat="server" src="" title="jpy 25022026 lg" vspace="2"/>
+          Yen Falls On Delayed BoJ Rate Hike Speculations
+         </a>
+         <span class="spn-artdate d-block">
+          February 25, 2026 04:43 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Japanese yen weakened against other major currencies in the European session on Wednesday amid rising speculations that the Bank of Japan (BOJ) is likely to delay its rate hike.
+
+Reports that Japan's Prime Minister Sanae Takaichi expressed concern about additional rate hikes during a meeting with...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3624708/commodity-currencies-rise-amid-risk-on-sentiment.aspx?type=fcom">
+          Commodity Currencies Rise Amid Risk-on Sentiment
+         </a>
+         <span class="spn-artdate d-block">
+          February 25, 2026 01:27 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The commodity currencies such as Australia, the New Zealand and the Canadian dollars strengthened against other major currencies in the Asian session on Wednesday amid increased risk-on sentiment by the investors, boosted by strong gains in technology stocks which mirrored their peer on the tech-heavy...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3624293/yen-falls-amid-ongoing-japan-political-uncertainty.aspx?type=fcom">
+          <img alt="jpy 24022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/jpy-24022026-lg.jpg" hspace="5" runat="server" src="" title="jpy 24022026 lg" vspace="2"/>
+          Yen Falls Amid Ongoing Japan Political Uncertainty
+         </a>
+         <span class="spn-artdate d-block">
+          February 24, 2026 03:53 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Japanese yen weakened against other major currencies in the Asian session on Tuesday, investors are nonetheless concerned about Japan's fiscal health, despite hopes that Japanese Prime Minister Sanae Takaichi will propose additional stimulus to help the economy.
+
+In addition, Japan's poor Q4 GDP...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3623952/u-s-dollar-falls-after-u-s-supreme-court-s-ruling-on-tariffs.aspx?type=fcom">
+          <img alt="usd 23022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/usd-23022026-lg.jpg" hspace="5" runat="server" src="" title="usd 23022026 lg" vspace="2"/>
+          U.S. Dollar Falls After U.S. Supreme Court's Ruling On Tariffs
+         </a>
+         <span class="spn-artdate d-block">
+          February 23, 2026 05:19 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The U.S. dollar weakened against other major currencies in the Asian session on Monday, after the U.S. Supreme Court striking down most of U.S. President Donald Trump's global tariffs saying the International Emergency Economic Powers Act, or IEEPA, does not authorize the president to impose tariffs....
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3623729/pound-rises-after-u-k-pmi-retail-sales-data.aspx?type=fcom">
+          <img alt="gbp 20022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/gbp-20022026-lg.jpg" hspace="5" runat="server" src="" title="gbp 20022026 lg" vspace="2"/>
+          Pound Rises After U.K. PMI, Retail Sales Data
+         </a>
+         <span class="spn-artdate d-block">
+          February 20, 2026 07:51 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The British pound strengthened against other major currencies in the European session on Friday, following the release of upbeat U.K. retail sales data for January and flash PMI data for February.
+
+Data from the Office for National Statistics showed that U.K. retail sales growth accelerated the most...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3623725/antipodean-currency-s-slide-as-asian-shares-traded-lower.aspx?type=fcom">
+          <img alt="audnzd 20022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/audnzd-20022026-lg.jpg" hspace="5" runat="server" src="" title="audnzd 20022026 lg" vspace="2"/>
+          Antipodean Currency's Slide As Asian Shares Traded Lower
+         </a>
+         <span class="spn-artdate d-block">
+          February 20, 2026 07:41 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The antipodean currencies such as the Australia and the New Zealand dollars weakened against their major currencies in the Asian session on Friday, as Asian stock markets traded lower amid renewed concerns about a military conflict between the U.S. and Iran, with reports suggesting American military...
+         </p>
+        </li>
+        <li class="list-group-item py-3">
+         <a class="fontSubhead fw-semibold text-black" href="https://www.rttnews.com/3623034/yen-falls-amid-ongoing-japan-political-concerns.aspx?type=fcom">
+          <img alt="jpy 19022026 lg" border="0" class="imgListRight" data-img-src="https://cdn.rttnews.com/articleimages/ustopstories/2026/february/jpy-19022026-lg.jpg" hspace="5" runat="server" src="" title="jpy 19022026 lg" vspace="2"/>
+          Yen Falls Amid Ongoing Japan Political Concerns
+         </a>
+         <span class="spn-artdate d-block">
+          February 19, 2026 02:26 ET
+         </span>
+         <p class="d-block fontSubDec mb-0">
+          The Japanese yen weakened against other major currencies in the Asian session on Thursday, as worries about Japan's fiscal health persist.
+
+Japanese Prime Minister, Sanae Takaichi, is anticipated to announce measures to boost the country's economy following an overwhelming win in a general election...
+         </p>
+        </li>
+        <li class="list-group-item alter-color">
+         <input id="ctl00_CPI_hdnPageNo" name="ctl00$CPI$hdnPageNo" type="hidden" value="1"/>
+         <div class="pt-3 pb-3" id="ctl00_CPI_dvPaging">
+          <nav aria-label="Page navigation example">
+           <ul class="pagination justify-content-center">
+            <li class="page-item active">
+             <a class="page-link" href="#">
+              1
+             </a>
+            </li>
+            <li class="page-item">
+             <a class="page-link" href="/list/forex-commentary.aspx?PageNum=2">
+              2
+             </a>
+            </li>
+            <li class="page-item">
+             <a aria-label="Next" class="page-link" href="/list/forex-commentary.aspx?PageNum=2" rel="next">
+              <span class="sr-only">
+               Next
+              </span>
+              <span aria-hidden="True">
+               »
+              </span>
+             </a>
+            </li>
+           </ul>
+          </nav>
+         </div>
+        </li>
+       </ul>
+       <div class="w-100 bg-light py-3 sticky-top mt-5">
+        <div class="text-center ad-center" id="ctl00_CPI_divRightSidePos4">
+         <!-- /21809114589/marketarticlelist_rtt_responsive_btf -->
+         <div id="div-gpt-ad-1568201759401-0">
+          <script>
+           googletag.cmd.push(function() { googletag.display('div-gpt-ad-1568201759401-0'); });
+          </script>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 col-xxl-4">
+       <div class="d-sm-block d-md-none pt-5">
+       </div>
+       <div class="w-100 bg-light py-3 mb-5">
+        <div class="text-center ad-center" id="ctl00_CPI_divRightSidePos1">
+         <!-- /21809114589/marketarticlelist_rtt_300x250_atf_1 -->
+         <div id="div-gpt-ad-1568201650341-0" style="width: 300px; height: 250px;">
+          <script>
+           googletag.cmd.push(function() { googletag.display('div-gpt-ad-1568201650341-0'); });
+          </script>
+         </div>
+        </div>
+       </div>
+       <div class="mb-5 d-inline-block">
+        <div class="mainRecentCont">
+         <div class="card">
+          <div class="card-header">
+           Global Economics Weekly Update - February 02-06, 2026
+          </div>
+          <div class="card-body">
+           <div class="ratio ratio-16x9">
+            <iframe allowfullscreen="" src="https://www.youtube.com/embed/cgLhP4DcOgQ?autoplay=1&amp;mute=1?rel=0">
+            </iframe>
+           </div>
+           <p class="card-text fs-6 pt-3">
+            <span class="spn-artdate">
+             March 06, 2026 13:56 ET
+            </span>
+            The week saw a drastic escalation of the war in the Middle East that raised concerns over the effect on crude oil prices and global trade. In economic news, survey data threw light on the trends in the U.S. private sector and labor market. Euro area inflation data and house price survey results in the U.K. were the highlights in Europe. In Asia, China setting its growth target for the year attracted attention.
+           </p>
+          </div>
+          <div class="card-footer">
+           <a class="text-blue" href="https://www.rttnews.com/content/latest-videos.aspx?utm_source=rttnews&amp;utm_medium=ecocalpage&amp;utm_campaign=latestvideohome">
+            <span class="float-end fs-6 fw-normal text-underline">
+             View More Videos
+             <i class="bi bi-arrow-right">
+             </i>
+            </span>
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="w-100 bg-light py-3 mb-5">
+        <div class="text-center ad-center" id="ctl00_CPI_divRightSidePos2">
+         <!-- /21809114589/marketarticlelist_rtt_300x250_btf_2 -->
+         <div id="div-gpt-ad-1568201678547-0" style="width: 300px; height: 250px;">
+          <script>
+           googletag.cmd.push(function() { googletag.display('div-gpt-ad-1568201678547-0'); });
+          </script>
+         </div>
+        </div>
+       </div>
+       <div class="mb-5">
+        <ul class="nav nav-tabs bg-light border rounded" id="myTab" role="tablist">
+         <li class="nav-item" id="ctl00_CPI_Mostpopular_Tab1" role="presentation">
+          <button aria-controls="home" aria-selected="true" class="nav-link active text-black fs-6 fw-semibold mvtab" data-bs-target="#home" data-bs-toggle="tab" id="home-tab" role="tab" type="button">
+           Editor's Pick
+          </button>
+         </li>
+         <li class="nav-item" id="ctl00_CPI_Mostpopular_Tab2" role="presentation">
+          <button aria-controls="profile" aria-selected="false" class="nav-link text-black fs-6 fw-semibold mvtab" data-bs-target="#profile" data-bs-toggle="tab" id="profile-tab" role="tab" type="button">
+           Most Read
+          </button>
+         </li>
+         <li class="nav-item" id="ctl00_CPI_Mostpopular_Tab3" role="presentation">
+          <button aria-controls="contact" aria-selected="false" class="nav-link text-black fs-6 fw-semibold mvtab" data-bs-target="#contact" data-bs-toggle="tab" id="contact-tab" role="tab" type="button">
+           Most Emailed
+          </button>
+         </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+         <div aria-labelledby="home-tab" class="tab-pane fade show active" id="home" role="tabpanel">
+          <ul class="list-group">
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628714/u-s-business-inventories-edge-slightly-higher-in-december.aspx">
+             U.S. Business Inventories Edge Slightly Higher In December
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 10:33 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628705/u-s-retail-sales-dip-0-2-in-january-less-than-expected.aspx">
+             U.S. Retail Sales Dip 0.2% In January, Less Than Expected
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 10:06 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628700/u-s-employment-unexpectedly-slumps-in-february-unemployment-rate-ticks-higher.aspx">
+             U.S. Employment Unexpectedly Slumps In February, Unemployment Rate Ticks Higher
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 10:00 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628591/lufthansa-stock-gains-on-positive-fy26-outlook-despite-weak-fy25-net-profit.aspx">
+             Lufthansa Stock Gains On Positive FY26 Outlook, Despite Weak FY25 Net Profit
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 04:53 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628368/u-s-labor-productivity-growth-slows-much-less-than-expected-in-q4.aspx">
+             U.S. Labor Productivity Growth Slows Much Less Than Expected In Q4
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 10:38 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628364/u-s-import-prices-rise-0-2-in-january-slightly-more-than-expected.aspx">
+             U.S. Import Prices Rise 0.2% In January, Slightly More Than Expected
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 10:11 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628362/u-s-jobless-claims-unchanged-at-slightly-upwardly-revised-level.aspx">
+             U.S. Jobless Claims Unchanged At Slightly Upwardly Revised Level
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 09:57 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628312/kroger-q4-profit-rises-sees-adj-eps-growth-in-fy26.aspx">
+             Kroger Q4 Profit Rises; Sees Adj. EPS Growth In FY26
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 08:18 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628246/kroger-sees-adj-eps-growth-in-fy26-update.aspx">
+             Kroger Sees Adj. EPS Growth In FY26 - Update
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 07:04 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627846/u-s-services-index-jumps-to-highest-level-in-over-three-years.aspx">
+             U.S. Services Index Jumps To Highest Level In Over Three Years
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 10:33 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627829/u-s-private-sector-job-growth-exceeds-estimates-in-february.aspx">
+             U.S. Private Sector Job Growth Exceeds Estimates In February
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 09:48 ET
+            </span>
+           </li>
+          </ul>
+         </div>
+         <div aria-labelledby="profile-tab" class="tab-pane fade" id="profile" role="tabpanel">
+          <ul class="list-group">
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628364/u-s-import-prices-rise-0-2-in-january-slightly-more-than-expected.aspx">
+             U.S. Import Prices Rise 0.2% In January, Slightly More Than Expected
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 10:11 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627832/glenmark-gets-fda-nod-for-fluticasone-propionate-inhalation-aerosol-eyes-u-s-launch-in-march-2026.aspx">
+             Glenmark Gets FDA Nod For Fluticasone Propionate Inhalation Aerosol, Eyes U.S. Launch In March 2026
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 09:57 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628673/u-s-employment-unexpectedly-slumps-by-92000-jobs-in-february.aspx">
+             U.S. Employment Unexpectedly Slumps By 92,000 Jobs In February
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 08:35 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628625/market-spotlight-still-on-middle-east-war.aspx">
+             Market Spotlight Still On Middle East War
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 06:27 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627926/japanese-market-sharply-higher-up-4.aspx">
+             Japanese Market Sharply Higher, Up 4%
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 20:26 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627920/australian-market-modestly-higher.aspx">
+             Australian Market Modestly Higher
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 20:06 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627615/ameriprise-financial-issues-update-on-expected-impacts-to-q1-results.aspx">
+             Ameriprise Financial Issues Update On Expected Impacts To Q1 Results
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:36 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628368/u-s-labor-productivity-growth-slows-much-less-than-expected-in-q4.aspx">
+             U.S. Labor Productivity Growth Slows Much Less Than Expected In Q4
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 10:38 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627846/u-s-services-index-jumps-to-highest-level-in-over-three-years.aspx">
+             U.S. Services Index Jumps To Highest Level In Over Three Years
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 10:33 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628700/u-s-employment-unexpectedly-slumps-in-february-unemployment-rate-ticks-higher.aspx">
+             U.S. Employment Unexpectedly Slumps In February, Unemployment Rate Ticks Higher
+            </a>
+            <span class="spn-artdate d-block">
+             March 06, 2026 10:00 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627829/u-s-private-sector-job-growth-exceeds-estimates-in-february.aspx">
+             U.S. Private Sector Job Growth Exceeds Estimates In February
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 09:48 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3628372/treasury-announces-details-of-long-term-securities-auctions.aspx">
+             Treasury Announces Details Of Long-Term Securities Auctions
+            </a>
+            <span class="spn-artdate d-block">
+             March 05, 2026 11:14 ET
+            </span>
+           </li>
+          </ul>
+         </div>
+         <div aria-labelledby="contact-tab" class="tab-pane fade" id="contact" role="tabpanel">
+          <ul class="list-group">
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627414/charli-xcx-s-wuthering-heights-debuts-atop-billboard-s-soundtracks-chart.aspx">
+             Charli XCX's 'Wuthering Heights' Debuts Atop Billboard's Soundtracks Chart
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 07:59 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627589/adidas-q4-operating-profit-more-than-doubles-lifts-dividend-by-40-plans-1-bln-buyback.aspx">
+             Adidas Q4 Operating Profit More Than Doubles; Lifts Dividend By 40%; Plans €1 Bln Buyback
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:07 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627415/motorhead-to-release-on-parole-sessions-box-set.aspx">
+             Motorhead To Release 'On Parole Sessions' Box Set
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 08:59 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627590/uchida-yoko-co-ltd-profit-advances-in-h1.aspx">
+             Uchida Yoko Co Ltd Profit Advances In H1
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:07 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627466/australia-trade-data-due-on-thursday.aspx">
+             Australia Trade Data Due On Thursday
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 17:29 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627592/bank-leumi-le-israel-profit-climbs-in-q4.aspx">
+             Bank Leumi Le Israel Profit Climbs In Q4
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:10 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627518/endeavour-group-h1-profit-drops-sales-edge-up-7-week-segmental-sales-rise-shares-down.aspx">
+             Endeavour Group H1 Profit Drops, Sales Edge Up; 7-week Segmental Sales Rise; Shares Down
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 00:02 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627593/bayer-q4-loss-widens-on-litigation-charges-weak-sales-warns-on-fy26.aspx">
+             Bayer Q4 Loss Widens On Litigation Charges, Weak Sales; Warns On FY26
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:12 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627529/sentinelone-appoints-sonalee-parekh-as-chief-financial-officer.aspx">
+             SentinelOne Appoints Sonalee Parekh As Chief Financial Officer
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 00:29 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627594/oculis-holding-s-q4-net-loss-narrows-plans-phase-3-trial-readouts-for-ocs-01-in-q22026.aspx">
+             Oculis Holding's Q4 Net Loss Narrows; Plans Phase 3 Trial Readouts For OCS-01 In Q2,2026
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:16 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627532/rio-tinto-enters-jv-to-expand-dampier-seawater-desalination-plant.aspx">
+             Rio Tinto Enters JV To Expand Dampier Seawater Desalination Plant
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 00:38 ET
+            </span>
+           </li>
+           <li class="list-group-item custom-li-border">
+            <a class="fontSubhead text-black fw-semibold" href="https://www.rttnews.com/3627596/continental-slips-to-annual-net-loss-sales-drop-expects-2026-sales-to-decline-on-volatile-market.aspx">
+             Continental Slips To Annual Net Loss, Sales Drop; Expects 2026 Sales To Decline On Volatile Market
+            </a>
+            <span class="spn-artdate d-block">
+             March 04, 2026 02:18 ET
+            </span>
+           </li>
+          </ul>
+         </div>
+        </div>
+        <input id="hdnVersion" type="hidden" value="Breaking News1"/>
+       </div>
+       <div class="w-100 bg-light py-3 mb-5">
+        <div class="text-center ad-center" id="ctl00_CPI_divRightSidePos3">
+         <!-- /21809114589/marketarticlelist_rtt_300x250_btf_3 -->
+         <div id="div-gpt-ad-1568201704736-0" style="width: 300px; height: 250px;">
+          <script>
+           googletag.cmd.push(function() { googletag.display('div-gpt-ad-1568201704736-0'); });
+          </script>
+         </div>
+        </div>
+       </div>
+       <div class="mb-5 sticky-top">
+        <div class="card">
+         <div class="card-header" id="ctl00_CPI_KeywordArticleControl_dvHeader">
+          <span class="fontSubhead text-black fw-semibold fs-5 no-hover" id="ctl00_CPI_KeywordArticleControl_lblTitle">
+           Latest Updates on COVID-19
+          </span>
+         </div>
+         <div class="card-body m-0 p-0">
+          <ul class="list-group">
+           <li class="list-group-item">
+            <a class="fontSubhead text-black fw-semibold" href="/3624837/coast-guard-reinstates-56-members-who-were-dismissed-for-refusing-covid-vaccine.aspx" target="_blank">
+             Coast Guard Reinstates 56 Members Who Were Dismissed For Refusing Covid Vaccine
+            </a>
+            <span class="spn-artdate d-block">
+             February 25, 2026 05:34 ET
+            </span>
+           </li>
+          </ul>
+         </div>
+         <div class="card-footer">
+          <a class="text-blue" href="../DisplayControls/%3C%25=%20String.Format(%22%7B0%7D%7B1%7D%22,%20RTTCMS.RTTSite.Common.LocationPath,%20%22list/coronavirus.aspx%22)%20%25%3E" id="ctl00_CPI_KeywordArticleControl_lnkViewMore">
+           <span class="float-end fs-6 fw-normal text-underline">
+            View More
+            <i class="bi bi-arrow-right">
+            </i>
+           </span>
+          </a>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="bottomBanner" id="ctl00_divBottomBanner">
+     </div>
+    </div>
+    <div id="ctl00_dvMostViewedPopup">
+    </div>
+    <div class="outerfooter bg-dark bg-gradient">
+     <div class="container-xl footer text-white p-3">
+      <div class="text-center fs-6">
+       <span class="footcopy">
+        Copyright © 2026 RTTNews. All rights reserved.
+       </span>
+       <span class="footdisc">
+        By using this site, you agree to the
+        <a class="text-white" href="https://www.rttnews.com/Disclaimer.aspx">
+         Terms of Service
+        </a>
+        .
+       </span>
+       <span class="footerLink">
+        <a class="text-white" href="https://www.rttnews.com/AboutUs.aspx">
+         About Us
+        </a>
+        |
+        <a class="text-white" href="https://www.rttnews.com/ContactUs.aspx">
+         Contact Us
+        </a>
+        |
+        <a class="text-white" href="https://www.rttnews.com/Privacy.aspx">
+         Privacy
+        </a>
+        |
+        <a class="text-white" href="https://www.rttnews.com/Sitemap.aspx">
+         Sitemap
+        </a>
+       </span>
+      </div>
+     </div>
+    </div>
+   </form>
+  </div>
+  <div id="ctl00_divscripts">
+   <script language="javascript" src="https://cdn.rttnews.com/js/v4/jquery-3.7.0.min.js" type="text/javascript">
+   </script>
+   <script language="javascript" src="https://cdn.rttnews.com/js/v4/popper.min.js" type="text/javascript">
+   </script>
+   <script language="javascript" src="https://cdn.rttnews.com/js/v4/bootstrap.bundle.min.js" type="text/javascript">
+   </script>
+   <!-- /21809114589/ArticleList_RTT_1x1_BTF_1 -->
+   <div id="div-gpt-ad-1582552352966-0" style="width: 1px; height: 1px;">
+    <script>
+     googletag.cmd.push(function() { googletag.display('div-gpt-ad-1582552352966-0'); });
+    </script>
+   </div>
+   <script type="text/javascript">
+    $(document).ready(function () { $("#lstSearchicon").hover(function () { $("#txtKeywordSearch").focus(); }, function() {}); const myOffcanvas = document.getElementById('offcanvasWithBothOptions'); myOffcanvas.addEventListener('shown.bs.offcanvas', () => { document.getElementById('txtKeywordSearchMob').focus(); }) });
+   </script>
+  </div>
+  <script type="text/javascript">
+   if (typeof wabtn4fg === "undefined") { wabtn4fg = 1; h = document.head || document.getElementsByTagName("head")[0], s = document.createElement("script"); s.type = "text/javascript"; s.src ="https://cdn.rttnews.com/js/v3/whatsapp-button.js"; h.appendChild(s); }
+  </script>
+  <script type="text/javascript">
+   window.___gcfg = {
+            lang: 'en-US'
+        };
+
+        (function () {
+            var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
+            po.src = 'https://apis.google.com/js/plusone.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
+        })();
+  </script>
+  <div style="overflow: hidden; height: 0px;">
+  </div>
+  <script type="text/javascript">
+   loadPolyfills();
+        LoadVideos();
+
+        ; (function () {
+            "use strict";
+            const imgPlaceholders = Array.from(document.querySelectorAll("[data-img-src]")); /// Array.from for IE
+            // gets last image (for the case when we want disconnect Intersection Observer completely after the last image has been downloaded)
+            const lastImg = imgPlaceholders[imgPlaceholders.length - 1];
+            const IMG_SRC_ATTR = "data-img-src";
+            const IMG_HIDDEN_CLASS = "is-hidden";
+
+
+            const observerOptions = {
+                threshold: 0.25 // when visibility passes the N% mark, i.e. when observer element is visible within its parent on N% at least.
+            };
+            // Initialize Observer object
+            const observer = new IntersectionObserver(handleIntersection, observerOptions);
+
+            imgPlaceholders.forEach(function (img) {
+                // Start observing
+                observer.observe(img);
+            });
+            function handleIntersection(entries, observerObj) {
+                entries.forEach(function (entry, i) {
+                    if (!entry.isIntersecting) return; /// the target is no longer as visible as the given threshold
+                    const img = entry.target; /// the real HTML Element
+                    loadImage(img);
+                    // we can instruct Intersetion observer to stop observing particular image that has been already downloaded.
+                    observerObj.unobserve(img); /// instructs the IntersectionObserver to stop observing the specified target element
+                });
+            };
+            //Load image according to it's data-img-src attribute,
+            function loadImage(img) {
+                const srcVal = img.getAttribute(IMG_SRC_ATTR);
+                if (srcVal) {
+                    img.src = srcVal; // replace fake src to the original one
+                    img.onload = function () {
+                        this.removeAttribute(IMG_SRC_ATTR);
+                        this.classList.remove(IMG_HIDDEN_CLASS);
+                    };
+                }
+            };
+
+        })();
+        //This JS function is used for lazy loading of images.
+        function LoadVideos() {
+            document.addEventListener("DOMContentLoaded", function () {
+                var lazyVideos = [].slice.call(document.querySelectorAll("video.lazy"));
+
+                if ("IntersectionObserver" in window) {
+                    var lazyVideoObserver = new IntersectionObserver(function (entries, observer) {
+                        entries.forEach(function (video) {
+                            if (video.isIntersecting) {
+                                for (var source in video.target.children) {
+                                    var videoSource = video.target.children[source];
+                                    if (typeof videoSource.tagName === "string" && videoSource.tagName === "SOURCE") {
+                                        videoSource.src = videoSource.dataset.src;
+                                    }
+                                }
+
+                                video.target.load();
+                                video.target.classList.remove("lazy");
+                                lazyVideoObserver.unobserve(video.target);
+                            }
+                        });
+                    });
+
+                    lazyVideos.forEach(function (lazyVideo) {
+                        lazyVideoObserver.observe(lazyVideo);
+                    });
+                }
+            });
+        }
+        //Polyfills for Intersection Observer and Array.from
+        function loadPolyfills() {
+            "use strict";
+            const isIntersectionObserverSupported = "IntersectionObserver" in window;
+            // If Intersection Observer doesn't supported we apply polyfill for support.
+            if (!isIntersectionObserverSupported) {
+                IntersectionObserverPolyfill();
+            };
+            // minified version of the Intersection Observer polyfill from: https://github.com/WICG/IntersectionObserver/tree/gh-pages/polyfill
+            function IntersectionObserverPolyfill() {
+                !function (t, e) { "use strict"; function n(t) { this.time = t.time, this.target = t.target, this.rootBounds = t.rootBounds, this.boundingClientRect = t.boundingClientRect, this.intersectionRect = t.intersectionRect || u(), this.isIntersecting = !!t.intersectionRect; var e = this.boundingClientRect, n = e.width * e.height, o = this.intersectionRect, i = o.width * o.height; this.intersectionRatio = n ? i / n : this.isIntersecting ? 1 : 0 } function o(t, e) { var n = e || {}; if ("function" != typeof t) throw Error("callback must be a function"); if (n.root && 1 != n.root.nodeType) throw Error("root must be an Element"); this._checkForIntersections = r(this._checkForIntersections.bind(this), this.THROTTLE_TIMEOUT), this._callback = t, this._observationTargets = [], this._queuedEntries = [], this._rootMarginValues = this._parseRootMargin(n.rootMargin), this.thresholds = this._initThresholds(n.threshold), this.root = n.root || null, this.rootMargin = this._rootMarginValues.map(function (t) { return t.value + t.unit }).join(" ") } function i() { return t.performance && performance.now && performance.now() } function r(t, e) { var n = null; return function () { n || (n = setTimeout(function () { t(), n = null }, e)) } } function s(t, e, n, o) { "function" == typeof t.addEventListener ? t.addEventListener(e, n, o || !1) : "function" == typeof t.attachEvent && t.attachEvent("on" + e, n) } function h(t, e, n, o) { "function" == typeof t.removeEventListener ? t.removeEventListener(e, n, o || !1) : "function" == typeof t.detatchEvent && t.detatchEvent("on" + e, n) } function c(t, e) { var n = Math.max(t.top, e.top), o = Math.min(t.bottom, e.bottom), i = Math.max(t.left, e.left), r = Math.min(t.right, e.right), s = r - i, h = o - n; return s >= 0 && h >= 0 && { top: n, bottom: o, left: i, right: r, width: s, height: h } } function a(t) { var e; try { e = t.getBoundingClientRect() } catch (n) { } return e ? (e.width && e.height || (e = { top: e.top, right: e.right, bottom: e.bottom, left: e.left, width: e.right - e.left, height: e.bottom - e.top }), e) : u() } function u() { return { top: 0, bottom: 0, left: 0, right: 0, width: 0, height: 0 } } function l(t, e) { for (var n = e; n;) { if (11 == n.nodeType && n.host && (n = n.host), n == t) return !0; n = n.parentNode } return !1 } if (!("IntersectionObserver" in t && "IntersectionObserverEntry" in t && "intersectionRatio" in t.IntersectionObserverEntry.prototype)) { var p = []; o.prototype.THROTTLE_TIMEOUT = 100, o.prototype.POLL_INTERVAL = null, o.prototype.observe = function (t) { if (!this._observationTargets.some(function (e) { return e.element == t })) { if (!t || 1 != t.nodeType) throw Error("target must be an Element"); this._registerInstance(), this._observationTargets.push({ element: t, entry: null }), this._monitorIntersections() } }, o.prototype.unobserve = function (t) { this._observationTargets = this._observationTargets.filter(function (e) { return e.element != t }), this._observationTargets.length || (this._unmonitorIntersections(), this._unregisterInstance()) }, o.prototype.disconnect = function () { this._observationTargets = [], this._unmonitorIntersections(), this._unregisterInstance() }, o.prototype.takeRecords = function () { var t = this._queuedEntries.slice(); return this._queuedEntries = [], t }, o.prototype._initThresholds = function (t) { var e = t || [0]; return Array.isArray(e) || (e = [e]), e.sort().filter(function (t, e, n) { if ("number" != typeof t || isNaN(t) || 0 > t || t > 1) throw Error("threshold must be a number between 0 and 1 inclusively"); return t !== n[e - 1] }) }, o.prototype._parseRootMargin = function (t) { var e = t || "0px", n = e.split(/\s+/).map(function (t) { var e = /^(-?\d*\.?\d+)(px|%)$/.exec(t); if (!e) throw Error("rootMargin must be specified in pixels or percent"); return { value: parseFloat(e[1]), unit: e[2] } }); return n[1] = n[1] || n[0], n[2] = n[2] || n[0], n[3] = n[3] || n[1], n }, o.prototype._monitorIntersections = function () { this._monitoringIntersections || (this._monitoringIntersections = !0, this._checkForIntersections(), this.POLL_INTERVAL ? this._monitoringInterval = setInterval(this._checkForIntersections, this.POLL_INTERVAL) : (s(t, "resize", this._checkForIntersections, !0), s(e, "scroll", this._checkForIntersections, !0), "MutationObserver" in t && (this._domObserver = new MutationObserver(this._checkForIntersections), this._domObserver.observe(e, { attributes: !0, childList: !0, characterData: !0, subtree: !0 })))) }, o.prototype._unmonitorIntersections = function () { this._monitoringIntersections && (this._monitoringIntersections = !1, clearInterval(this._monitoringInterval), this._monitoringInterval = null, h(t, "resize", this._checkForIntersections, !0), h(e, "scroll", this._checkForIntersections, !0), this._domObserver && (this._domObserver.disconnect(), this._domObserver = null)) }, o.prototype._checkForIntersections = function () { var t = this._rootIsInDom(), e = t ? this._getRootRect() : u(); this._observationTargets.forEach(function (o) { var r = o.element, s = a(r), h = this._rootContainsTarget(r), c = o.entry, u = t && h && this._computeTargetAndRootIntersection(r, e), l = o.entry = new n({ time: i(), target: r, boundingClientRect: s, rootBounds: e, intersectionRect: u }); c ? t && h ? this._hasCrossedThreshold(c, l) && this._queuedEntries.push(l) : c && c.isIntersecting && this._queuedEntries.push(l) : this._queuedEntries.push(l) }, this), this._queuedEntries.length && this._callback(this.takeRecords(), this) }, o.prototype._computeTargetAndRootIntersection = function (n, o) { if ("none" != t.getComputedStyle(n).display) { for (var i = a(n), r = i, s = n.parentNode, h = !1; !h;) { var u = null; if (s == this.root || s == e.body || s == e.documentElement || 1 != s.nodeType ? (h = !0, u = o) : "visible" != t.getComputedStyle(s).overflow && (u = a(s)), u && (r = c(u, r), !r)) break; s = s.parentNode } return r } }, o.prototype._getRootRect = function () { var t; if (this.root) t = a(this.root); else { var n = e.documentElement, o = e.body; t = { top: 0, left: 0, right: n.clientWidth || o.clientWidth, width: n.clientWidth || o.clientWidth, bottom: n.clientHeight || o.clientHeight, height: n.clientHeight || o.clientHeight } } return this._expandRectByRootMargin(t) }, o.prototype._expandRectByRootMargin = function (t) { var e = this._rootMarginValues.map(function (e, n) { return "px" == e.unit ? e.value : e.value * (n % 2 ? t.width : t.height) / 100 }), n = { top: t.top - e[0], right: t.right + e[1], bottom: t.bottom + e[2], left: t.left - e[3] }; return n.width = n.right - n.left, n.height = n.bottom - n.top, n }, o.prototype._hasCrossedThreshold = function (t, e) { var n = t && t.isIntersecting ? t.intersectionRatio || 0 : -1, o = e.isIntersecting ? e.intersectionRatio || 0 : -1; if (n !== o) for (var i = 0; i < this.thresholds.length; i++) { var r = this.thresholds[i]; if (r == n || r == o || n > r != o > r) return !0 } }, o.prototype._rootIsInDom = function () { return !this.root || l(e, this.root) }, o.prototype._rootContainsTarget = function (t) { return l(this.root || e, t) }, o.prototype._registerInstance = function () { p.indexOf(this) < 0 && p.push(this) }, o.prototype._unregisterInstance = function () { var t = p.indexOf(this); -1 != t && p.splice(t, 1) }, t.IntersectionObserver = o, t.IntersectionObserverEntry = n } }(window, document);
+            };
+            if (typeof Array.from !== "function") {
+                Array.from = function (arrLikeObj) {
+                    return Array.prototype.slice.call(arrLikeObj, 0);
+                }
+            };
+        };
+
+        $(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+
+            //Call this function if page is using carousel
+            if ($('.carousel').length > 0) {
+                const myCarouselElement = document.querySelector('#topstoryCarousel')
+
+                const carousel = new bootstrap.Carousel(myCarouselElement, {
+                    interval: 5000,
+                    touch: false,
+                })
+            }
+        })
+  </script>
+ </body>
+</html>
+
+
+
